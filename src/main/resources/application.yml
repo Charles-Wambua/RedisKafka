@@ -1,0 +1,24 @@
+server:
+  port: 8088
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/safaricom_c2b
+    username: c2b_user
+    password: new_secure_password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  kafka:
+    bootstrap-servers: localhost:9094
+
+  data:
+    redis:
+      host: localhost
+      port: 6479
+
+logging:
+  level:
+    root: INFO
